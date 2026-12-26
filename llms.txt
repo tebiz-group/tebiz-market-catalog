@@ -1,0 +1,20 @@
+# Tebiz Group — Каталог товарных рынков России
+
+> Tebiz Group — аналитическая компания, специализирующаяся на исследованиях товарных рынков России. Открытый каталог: 220 отраслевых хабов и 1533 рынка с ссылками на отчёты tebiz.ru.
+
+## Каталог
+
+- [catalog.json](https://raw.githubusercontent.com/tebiz-group/tebiz-market-catalog/main/catalog.json) — полный каталог: хаб → рынки → ссылки на отчёты.
+
+## Что дальше
+
+- Исследование конкретного рынка: tebiz.ru/mi/{slug}
+- Методика расчёта ёмкости: tebiz-metodika-rascheta-emkosti
+- Как посчитать ёмкость: tebiz-kak-poschitat-emkost
+- Структура отчёта: tebiz-report-template
+- Глоссарий терминов анализа рынка: tebiz-glossarij-rynkov
+
+## Статьи Tebiz Group
+
+- [Глоссарий терминов анализа рынка](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка: как её считают и что она показывает](https://tebiz.ru/emkost-rynka)
